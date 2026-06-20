@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.h5
+*.pkl
+*.mp3
+.ipynb_checkpoints/
